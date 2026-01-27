@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 
+ * GLAM SALON Design System
+ * A luxurious salon booking platform with rose gold accents
+ * Typography: Playfair Display (headings) + Inter (body)
+ * Palette: Warm creams, rose gold, charcoal, coral accents
+ */
+
+@layer base {
+  :root {
+    /* Core palette - warm cream base */
+    --background: 30 25% 98%;
+    --foreground: 20 15% 15%;
+
+    /* Card surfaces with subtle warmth */
+    --card: 30 30% 99%;
+    --card-foreground: 20 15% 15%;
+
+    /* Popovers/dropdowns */
+    --popover: 30 30% 99%;
+    --popover-foreground: 20 15% 15%;
+
+    /* Primary - Rose Gold */
+    --primary: 15 65% 55%;
+    --primary-foreground: 30 25% 98%;
+
+    /* Secondary - Soft Blush */
+    --secondary: 20 30% 94%;
+    --secondary-foreground: 20 15% 25%;
+
+    /* Muted - Warm Gray */
+    --muted: 25 15% 92%;
+    --muted-foreground: 20 10% 45%;
+
+    /* Accent - Coral Rose */
+    --accent: 8 75% 60%;
+    --accent-foreground: 30 25% 98%;
+
+    /* Destructive */
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 30 25% 98%;
+
+    /* Borders and Inputs */
+    --border: 25 20% 88%;
+    --input: 25 20% 88%;
+    --ring: 15 65% 55%;
+
+    --radius: 0.75rem;
+
+    /* Custom salon colors */
+    --rose-gold: 15 65% 55%;
+    --rose-gold-light: 15 55% 75%;
+    --rose-gold-dark: 15 70% 40%;
+    --champagne: 40 50% 92%;
+    --charcoal: 20 15% 20%;
+    --cream: 30 25% 96%;
+    --coral: 8 75% 60%;
+    --sage: 140 20% 75%;
+    --success: 145 65% 42%;
+    --warning: 38 92% 50%;
+
+    /* Sidebar */
+    --sidebar-background: 30 25% 97%;
+    --sidebar-foreground: 20 15% 25%;
+    --sidebar-primary: 15 65% 55%;
+    --sidebar-primary-foreground: 30 25% 98%;
+    --sidebar-accent: 20 30% 94%;
+    --sidebar-accent-foreground: 20 15% 25%;
+    --sidebar-border: 25 20% 88%;
+    --sidebar-ring: 15 65% 55%;
+
+    /* Gradients */
+    --gradient-rose: linear-gradient(135deg, hsl(15, 65%, 55%) 0%, hsl(8, 75%, 60%) 100%);
+    --gradient-gold: linear-gradient(135deg, hsl(40, 50%, 92%) 0%, hsl(15, 55%, 75%) 100%);
+    --gradient-cream: linear-gradient(180deg, hsl(30, 25%, 98%) 0%, hsl(30, 30%, 94%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsla(20, 15%, 15%, 0.7) 0%, hsla(15, 65%, 30%, 0.5) 100%);
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -4px hsla(20, 15%, 15%, 0.08);
+    --shadow-medium: 0 8px 30px -6px hsla(20, 15%, 15%, 0.12);
+    --shadow-glow: 0 0 30px -5px hsla(15, 65%, 55%, 0.25);
+  }
+
+  .dark {
+    --background: 20 15% 10%;
+    --foreground: 30 25% 95%;
+
+    --card: 20 15% 12%;
+    --card-foreground: 30 25% 95%;
+
+    --popover: 20 15% 12%;
+    --popover-foreground: 30 25% 95%;
+
+    --primary: 15 65% 60%;
+    --primary-foreground: 20 15% 10%;
+
+    --secondary: 20 12% 18%;
+    --secondary-foreground: 30 25% 90%;
+
+    --muted: 20 12% 18%;
+    --muted-foreground: 25 15% 60%;
+
+    --accent: 8 70% 55%;
+    --accent-foreground: 30 25% 98%;
+
+    --destructive: 0 65% 50%;
+    --destructive-foreground: 30 25% 98%;
+
+    --border: 20 12% 22%;
+    --input: 20 12% 22%;
+    --ring: 15 65% 60%;
+
+    --rose-gold: 15 65% 60%;
+    --rose-gold-light: 15 50% 70%;
+    --rose-gold-dark: 15 70% 45%;
+    --champagne: 40 40% 25%;
+    --charcoal: 20 15% 85%;
+    --cream: 30 20% 18%;
+
+    --sidebar-background: 20 15% 8%;
+    --sidebar-foreground: 30 25% 90%;
+    --sidebar-primary: 15 65% 60%;
+    --sidebar-primary-foreground: 20 15% 10%;
+    --sidebar-accent: 20 12% 16%;
+    --sidebar-accent-foreground: 30 25% 90%;
+    --sidebar-border: 20 12% 20%;
+    --sidebar-ring: 15 65% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    @apply font-medium tracking-tight;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Playfair Display', serif;
+  }
+
+  .font-body {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  .gradient-rose {
+    background: var(--gradient-rose);
+  }
+
+  .gradient-gold {
+    background: var(--gradient-gold);
+  }
+
+  .gradient-cream {
+    background: var(--gradient-cream);
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-medium {
+    box-shadow: var(--shadow-medium);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .text-gradient {
+    background: var(--gradient-rose);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .glass {
+    @apply backdrop-blur-md bg-background/80;
+  }
+
+  .glass-rose {
+    @apply backdrop-blur-md;
+    background: hsla(15, 65%, 55%, 0.1);
+  }
+}

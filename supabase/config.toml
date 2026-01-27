@@ -1,0 +1,40 @@
+project_id = "aoutknlkklmnnuyugcai"
+
+[functions.send-otp]
+verify_jwt = false
+
+[functions.verify-otp]
+verify_jwt = false
+
+[functions.create-salon]
+verify_jwt = false
+
+[functions.update-salon]
+verify_jwt = false
+
+[functions.approve-salon]
+verify_jwt = false
+
+[functions.list-salons]
+verify_jwt = false
+
+[functions.create-booking]
+verify_jwt = false
+
+[functions.cancel-booking]
+verify_jwt = false
+
+[functions.complete-booking]
+verify_jwt = false
+
+[functions.list-bookings]
+verify_jwt = false
+
+[functions.update-user]
+verify_jwt = false
+
+[functions.list-users]
+verify_jwt = false
+
+[functions.manage-user-role]
+verify_jwt = false
